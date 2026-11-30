@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incenar"
+version = "0.2.0"
+description = "Official Python client for the InceNar API."
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["incenar"]
+package-data = { incenar = ["py.typed"] }

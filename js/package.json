@@ -1,0 +1,17 @@
+{
+  "name": "@incenar/sdk",
+  "version": "0.2.0",
+  "description": "Official JavaScript and TypeScript client for the InceNar API.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+    "./webhooks": { "types": "./src/webhooks.d.ts", "default": "./src/webhooks.js" }
+  },
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/sdk.test.js" },
+  "license": "MIT",
+  "sideEffects": false
+}
