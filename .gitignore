@@ -8,4 +8,3 @@ __pycache__/
 vendor/
 composer.lock
 .DS_Store
-PUBLISHING.md
