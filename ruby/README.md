@@ -29,4 +29,3 @@ winget install RubyInstallerTeam.Ruby.3.3
 ```
 
 Exit code 5 ("You cancelled the installation") means the installer's elevation prompt was dismissed or the shell is not elevated. Reopen PowerShell with Run as administrator and accept the prompt. Then open a new terminal and check with `ruby -v`.
-
