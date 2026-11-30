@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+*.gem
+vendor/
+composer.lock
+.DS_Store
